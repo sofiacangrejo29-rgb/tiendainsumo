@@ -1,0 +1,1 @@
+el formulario de registro debe tener el metodo post y los input deben tener los name y los id(identificadores)
